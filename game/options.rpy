@@ -14,13 +14,13 @@
 ##
 ## The _() surrounding the string marks it as eligible for translation.
 
-define config.name = _("Scribbler UI")
+define config.name = _("Cloudfall")
 
 ## A short name for the game used for executables and directories in the built
 ## distribution. This must be ASCII-only, and must not contain spaces, colons,
 ## or semicolons.
 
-define build.name = "ScribblerUI"
+define build.name = "Cloudfall"
 
 ## Save directory ##############################################################
 ##
@@ -37,7 +37,7 @@ define build.name = "ScribblerUI"
 ## literal string, not an expression.
 
 ## Note: a typical save_directory value looks like "FreshProject-1671818013"
-define config.save_directory = "Scribbler-1769231162"
+define config.save_directory = "Cloudfall-1769231162"
 
 
 ## The version of the game.
