@@ -6,7 +6,7 @@
 ## https://www.renpy.org/doc/html/screen_special.html#main-menu
 
 
-image main_menu_background = "images/bg sky.png"
+image main_menu_background = "images/summer8.png"
 ## Replace this with y"our background image, if you like
 
 
