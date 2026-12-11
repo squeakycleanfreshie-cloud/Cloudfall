@@ -100,6 +100,41 @@ label milking:
             "She finishes making breakfast, and you both sit down at the table"
             jump breakfast
 label breakfast:
+    a "I made eggs. Straight from the farm!"
+    m "Thanks."
+    "You eat your eggs."
+    "They taste good."
+    "Your new life on this farm might not be the worst."
+    m "So. Do I have to go to school here?"
+    m "Is their even a school in the area?"
+    a "yes. Katoomba High School is a 1 hour drive"
+    m "thats so far."
+    a "don't worry, I won't need to drive you. Their is a bus!"
+    m "great."
+    m "but I'm 17. I don't need to go to school anymore."
+    m "I would rather just work on the farm."
+    a "oh miles. You have just got here. You probably want to hang out with people your own age, not your auntie!"
+    m "I mean, I miss my old home"
+    a "I understand. I would too. But in life, hard things happen. And we have to get through them."
+    m "Okay."
+    a "So are you ready for school tommorow? Do you have everything you need"
+    m "I guess. I might need some more pens or books."
+    a "I can take you today."
+    m "Thanks."
+    a "Life here is going to be hard. But you will enjoy it."
+    m "Thanks..I guess."
+    "You finish your eggs, fried sunny side up."
+    "She didn't give you a choice how you had them."
+    # :sob: why does that line sound like AI slop.
+    # its not i promie
+    a "I'm going to finish some jobs, and what do you think we meet at 12:00 to go to the general store to get your stuff?"
+    m "Sounds good."
+    a "You can entertain yourself in the meantime"
+    "You walk outside. What do you do?"
+    menu:
+        "Go on a hike":
+        "Help Astrid with Work":
+        "Read your book":
 
     return
 
