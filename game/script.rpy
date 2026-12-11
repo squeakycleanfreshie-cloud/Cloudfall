@@ -4,6 +4,7 @@ define m = Character("Miles", color="#FFB35C")
 define c = Character("Cooper", color="#FFB35C")
 define be = Character("Bennett", color="#FFB35C")
 define a = Character("Astrid")
+define ar = Character("Arlo")
 
 # 
 image menu = Transform("menu.png", xysize=(config.screen_width, config.screen_height), fit="fill")
@@ -133,6 +134,19 @@ label breakfast:
     "You walk outside. What do you do?"
     menu:
         "Go on a hike":
+            "You walk outside and just keep walking to the trail entry"
+            scene summer6 with fade
+            "You walk through the trails."
+            "You try to look on the bright side about this new life."
+            "Katoomba is really nice. There might not be much here, but you can live with it"
+            "Hopefully at school tommorow, you can find some freinds."
+            "While walking, you come to an intersection. There is a large rock that a lies sits on, tanning."
+            "He hears you step, and turns around"
+            ar "Hey"
+            m "hi."
+            m "my names miles. I just moved in."
+            ar "Do you want to chill here?"
+            m "Sure."
         "Help Astrid with Work":
         "Read your book":
 
