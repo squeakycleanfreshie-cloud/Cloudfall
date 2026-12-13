@@ -191,7 +191,29 @@ label breakfast:
             "you have an hour, so you decide to just read. There isn't a TV in your new home, or any wifi"
             jump read
         "Help Astrid with Work":
-            "You "
+            "You run over to astrid"
+            m "can I help you on the farm?"
+            a "It's good to see you care miles!"
+            a "but right now I'm cleaning up peaches area."
+            a "it is pretty gross. are you sure you want to help?"
+            menu:
+                "Yeah!":
+                    m "I will still help!"
+                    a "Amazing!"
+                    "She hands you a pair of gloves and a trash bag"
+                    a "lets get cleaning."
+                    "you and her clean peaches enclosure. She moo's while you do it."
+                    a "She is very loud today!"
+                    m "what does that mean?"
+                    a "means shes lonley. at least thats what I think it means."
+                    m "can we get her a freind?"
+                    a "I was thinking about it. I couldn't handle everything by myself, but now that your around, mabye"
+                "Umm..Maybe not":
+                    m "maybe not. I'm sorry auntie."
+                    a "It is fine!"
+                    "You walk away, and spend the rest of time in your room, reading."
+                    jump read
+                
         "Read your book":
             jump read
 
