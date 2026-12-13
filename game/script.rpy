@@ -134,6 +134,7 @@ label breakfast:
     "You walk outside. What do you do?"
     menu:
         "Go on a hike":
+            $ arlo_dinner = True
             "You walk outside and just keep walking to the trail entry"
             scene summer6 with fade
             "You walk through the trails."
@@ -207,7 +208,12 @@ label breakfast:
                     m "what does that mean?"
                     a "means shes lonley. at least thats what I think it means."
                     m "can we get her a freind?"
-                    a "I was thinking about it. I couldn't handle everything by myself, but now that your around, mabye"
+                    a "I was thinking about it. I couldn't handle everything by myself, but now that your around, mabye?"
+                    m "you finish cleaning."
+                    a "now I can take you to the general store!"
+                    m "great."
+                    jump store_visit
+
                 "Umm..Maybe not":
                     m "maybe not. I'm sorry auntie."
                     a "It is fine!"
@@ -215,10 +221,55 @@ label breakfast:
                     jump read
                 
         "Read your book":
-            jump read
 
 label read:
-    
+    jump read
+    "You walk over to your room, and there are a few books on your desk."
+    "Astrid must have gotten them."
+    menu:
+        "Pride and Prejudice":
+            "You read the first chapter."
+            "Mrs. Bennet excitedly tells her husband that a rich young bachelor has rented Netherfield Park."
+            "She wants Mr. Bennet to visit him first, so he'll meet their daughters."
+            "Mr. Bennet teases her the whole way through."
+        "Dune":
+            "You read the first chapter."
+            "Paul Atreides, a teenage heir, is days from leaving his home planet for the desert world of Arrakis."
+            "A Bene Gesserit Reverend Mother comes to test him."
+            "She holds a poison needle to his neck and makes him put his hand in a box of pain."
+            "If he pulls out, he dies."
+        "1984":
+            "You read the first chapter."
+            "Winston Smith slips into his apartment building on a cold April day."
+            "Posters of Big Brother watch him everywhere, and the telescreen in his flat can't be turned off."
+            "He hides in an alcove and starts a diary, which is a crime."
+    "you finish the first chapter, and look at your watch. It is 11:54. You rush over to your Auntie"
+    a "Hey Miles!"
+    m "Hi!"
+    if arlo_dinner == true:
+        m "I saw the neghbour."
+        a "Arlo?"
+        m "yeah. He is nice."
+        a "Yeah. His mum is always trying to invite me to dinner."
+        m "oh yeah, about that..I said we would go to dinner with them."
+        a "great."
+    else:
+        label store_visit
+        a "also, the next door negihbour invited us for dinner."
+        a "You will get to meet arlo."
+        m "whos that?"
+        a "their son. Hes the same age as you I think."
+        m "cool. hopefully he likes me."
+    jump store_visit_drive
 
+    
     return
+
+label store_visit_drive:
+    "You hop in the car with Astrid, and you drive to the general store."
+    "It is 30minutes away."
+    "everything in this town is so far away."
+    a "What do you want to listen?"
+    a "we have radio, or radio!"
+    "She laughs, but you don't find the joke funny"
 
