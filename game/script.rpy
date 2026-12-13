@@ -5,16 +5,22 @@ define c = Character("Cooper", color="#FFB35C")
 define be = Character("Bennett", color="#FFB35C")
 define a = Character("Astrid")
 define ar = Character("Arlo")
+define ma = Character("Marley")
 
-# 
+# image fit to screnn
 image menu = Transform("menu.png", xysize=(config.screen_width, config.screen_height), fit="fill")
 
+# transitions
 define slow_melt = ImageDissolve(Image("MVN Transitions/maps/Melt/MVNMelt05.png"), 6.0, 4.0)
 define Turbulence = ImageDissolve(Image("MVN Transitions/maps/Perlin/MVNPerlin01.png"), 2.0, 8)
 
+# typewriter animation for text
 define config.default_text_cps = 20
+
+# relationship vars
 default astrid_relationship = 5
 
+# the game starts here yay
 label start:
     $ preferences.text_cps = 20
     scene menu
@@ -192,6 +198,7 @@ label breakfast:
             "you have an hour, so you decide to just read. There isn't a TV in your new home, or any wifi"
             jump read
         "Help Astrid with Work":
+            $ astrid_relationship += 1
             "You run over to astrid"
             m "can I help you on the farm?"
             a "It's good to see you care miles!"
@@ -199,6 +206,7 @@ label breakfast:
             a "it is pretty gross. are you sure you want to help?"
             menu:
                 "Yeah!":
+                    $ astrid_relationship += 1
                     m "I will still help!"
                     a "Amazing!"
                     "She hands you a pair of gloves and a trash bag"
@@ -255,15 +263,15 @@ label read:
         a "great."
     else:
         label store_visit
-        a "also, the next door negihbour invited us for dinner."
-        a "You will get to meet arlo."
-        m "whos that?"
-        a "their son. Hes the same age as you I think."
-        m "cool. hopefully he likes me."
+            a "also, the next door negihbour invited us for dinner."
+            a "You will get to meet arlo."
+            m "whos that?"
+            a "their son. Hes the same age as you I think."
+            m "cool. hopefully he likes me."
     jump store_visit_drive
 
     
-    return
+    
 
 label store_visit_drive:
     "You hop in the car with Astrid, and you drive to the general store."
@@ -272,4 +280,41 @@ label store_visit_drive:
     a "What do you want to listen?"
     a "we have radio, or radio!"
     "She laughs, but you don't find the joke funny"
+    m "I guess we will just put on the radio"
+    a "good choice"
+    "She puts on the radio. It is country music"
+    "You hate country music."
+    m "I changed my mind. Can we just listen to no music?"
+    a "but I like this song.."
+    m "fine. But after this song can we turn it off?"
+    a "fine."
+    "The car ride goes ok. Nothing much happens."
+    "You arrive at the general store."
+    "It is an old store. One that you would normally just drive past, thinking it was someones house"
+    m "What does this place sell?"
+    a "Everything."
+    "You walk inside, and astrid knows the owner well."
+    ma "Hey astrid! How you been goin'"
+    "He has a thick east london accent. "
+    a "Good Marty, Havent seen you in a while. How have you been?"
+    ma "Just work. Not much to talk bout."
+    ma "but what brings you 'ere? And who is that standing next to you?"
+    a "This is miles, my neice."
+    a "Say hello Miles."
+    m "Hi."
+    ma "Ello' Miles!"
+    a "We came over to get some notebooks for school."
+    a "He starts tommorow."
+    ma "T'ats great! I just got some new 'ationary in!"
+    ma "And we on't normally get new stuff like dat in!"
+    a "Great. We will go look for it"
+    "The conversation ends with marty."
+    a "Feel free to get some snacks."
+    "You walk around the store."
+    "It is like a local corner store. There is lots of stuff, its just all a little bit old."
+    "You spot the stationary at the back. You pick up a few notebooks and pens."
+    "You then try to find something else."
+    "Nothing really spots your eye."
+    "You"
 
+    return
