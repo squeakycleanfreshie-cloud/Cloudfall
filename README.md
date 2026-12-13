@@ -24,9 +24,9 @@ I made this project for hack club's terra, week 8. I'm still standing! I made th
 I learned more about installing renpy addons from itch.io. I keep on stregnthening my knowledge in renpy. 
 
 ## Assets
-I got most of the assets from itch.io. Here are the links: \
-- Link Coming Soon \
-- Link Coming soon \ 
+I got most of the assets from itch.io. Here are the links: 
+- Link Coming Soon 
+- Link Coming soon 
 
 ## AI usage
 I didn't really use AI for this project! That shows that I am learning in my skills in renpy! 
