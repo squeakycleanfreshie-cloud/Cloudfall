@@ -6,6 +6,7 @@ define be = Character("Bennett", color="#FFB35C")
 define a = Character("Astrid")
 define ar = Character("Arlo")
 define ma = Character("Marty")
+define c = Character("Cherryl")
 
 # image fit to screnn
 image menu = Transform("menu.png", xysize=(config.screen_width, config.screen_height), fit="fill")
@@ -141,6 +142,7 @@ label breakfast:
     "You walk outside. What do you do?"
     menu:
         "Go on a hike":
+            $ arlo_relationship += True
             $ arlo_dinner = True
             "You walk outside and just keep walking to the trail entry"
             scene summer6 with fade
@@ -359,6 +361,48 @@ label store_visit_drive:
         ar "Yes. I'm 17, but I get treated like i'm 13."
         ar "so many rules."
         m "thats so unfair"
+        ar "yeah."
+        m "have you ever even considered leaving though. you don't have to stay."
+        ar "no. I do have to stay."
+        ar "no matter how strict my mum is, she will fall apart without me."
+        ar "and my dad wont help her."
+        m "oh."
+        m "thats tough."
+        s "Come on Arlo! We have to go prepare for dinner!"
+        m "See you at dinner tonight!"
+        ar "Bye!"
+        "Arlo gets pulled away by his mum"
+        "You and Astrid also drive home. It is 1:30 by the time you get back."
+        jump lunch
+    else:
+        a "Hey Sheryl!"
+        s "Hi Astrid!"
+        a "Miles, this is arlo and cheryl, our neighbours."
+        m "Hello."
+        ar "hi."
+        a "We are going to have dinner tonight, and you will get to know Arlo."
+        
+
+label lunch:
+    a "Lunch time."
+    a "What do you want in your sandwich?"
+    $ s1 = renpy.input("First Ingredient:")
+    $ s2 = renpy.input("Second Ingredient:")
+    $ s3 = renpy.input("Third Ingredient:")
+    "Astrid finds the ingredients. She puts them on the kitchen counter"
+    a "Feel free to make it yourself."
+    "You get two slices of bread."
+    menu: 
+        "add butter":
+            "You add some butter to both slices"
+        "add mayo":
+            "You add some mayonaise to both slices"
+        "add nothing":
+            "You like your bread plain."
+    "You then add the [s1]"
+    "Top it with [s2]"
+    "And add a little bit of [s3], but not too much"
+    
 
     else:
 
