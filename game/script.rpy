@@ -172,11 +172,31 @@ label breakfast:
             m "I have read that too! You havne't finished it yet, right?"
             ar "no.."
             m "Just wait, it gets so good."
-            ar "yeah, and my other favourite book is probably like"
+            ar "yeah, and my other favourite book is probably like wuthering heights."
+            m "I havn't read it. What is it about?"
+            ar "So basical-"
+            "his phone rings, his mum calling him. He picks up the phone and answers it"
+            ar "Hey mum."
+            ar "Okay, I'm so sorry, I'm just with miles."
+            ar "Miles is Astrids nephew."
+            ar "Thank you mum, I will ask him. See you."
+            "He hangs up the phone."
+            ar "My mum wants me back home."
+            ar "But do you and astrid want to come to ours for dinner?"
+            m "I will ask astrid, but sure!"
+            ar "Arlo packs up his sunscreen, book and towel in his tote and rushes off."
+            ar "bye!"
+            m "You walk back home, and it is 11:00. The time went really quickly"
+            scene summer1 with fade
+            "you have an hour, so you decide to just read. There isn't a TV in your new home, or any wifi"
+            jump read
         "Help Astrid with Work":
-            ar "hey"
+            "You "
         "Read your book":
-            ar "hey"
+            jump read
+
+label read:
+    
 
     return
 

@@ -1,6 +1,7 @@
 <div align="center">
 # Cloudfall
-short emotional visual novel game.
+short renpy visual novel game where you are miles. You have just moved to Katoomba, a small town after your parent died. Navigate freindships, lovers and relationships in a small town where loosing a freindship means everyone knows.
+
 [![Made with Ren'Py](https://img.shields.io/badge/Made_with-Ren%27Py-ff7f7f)](https://www.renpy.org/)
 [![Made with VS Code](https://img.shields.io/badge/Made_with-VS_Code-007ACC?logo=visualstudiocode&logoColor=white)](https://www.vscode.dev/)
 [![Hack Club Terra](https://img.shields.io/badge/Hack_Club-Terra-ec3750)](https://terra.hackclub.com//)
@@ -27,7 +28,7 @@ I got most of the assets from itch.io. Here are the links: \
 - Link Coming soon \ 
 
 ## AI usage
-I didn't really use AI for this project! That shows that I am learning!
+I didn't really use AI for this project! That shows that I am learning in my skills in renpy! 
 
 ## Image Gallery
-Link coming soon
+Images coming soon
