@@ -32,4 +32,10 @@ I got most of the assets from itch.io. Here are the links:
 I didn't really use AI for this project! That shows that I am learning in my skills in renpy! 
 
 ## Image Gallery
-Images coming soon
+<img width="2812" height="1540" alt="image" src="https://github.com/user-attachments/assets/27879eff-df46-4176-b43c-b81911c949c6" />
+<img width="2818" height="1578" alt="image" src="https://github.com/user-attachments/assets/7d3f0cee-d65d-470c-9bd1-4614c6a95961" />
+<img width="2818" height="1480" alt="image" src="https://github.com/user-attachments/assets/08639ad5-a2a8-49e5-91fd-5367278b70e5" />
+
+
+
+
