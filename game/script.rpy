@@ -5,7 +5,7 @@ define c = Character("Cooper", color="#FFB35C")
 define be = Character("Bennett", color="#FFB35C")
 define a = Character("Astrid")
 define ar = Character("Arlo")
-define ma = Character("Marley")
+define ma = Character("Marty")
 
 # image fit to screnn
 image menu = Transform("menu.png", xysize=(config.screen_width, config.screen_height), fit="fill")
@@ -19,6 +19,7 @@ define config.default_text_cps = 20
 
 # relationship vars
 default astrid_relationship = 5
+default arlo_relationship = 5
 
 # the game starts here yay
 label start:
@@ -315,6 +316,51 @@ label store_visit_drive:
     "You spot the stationary at the back. You pick up a few notebooks and pens."
     "You then try to find something else."
     "Nothing really spots your eye."
-    "You"
+    "You walk back over to astrid."
+    m "I found the books. I couldn't find anything else"
+    a "Okay. Just let me look for 5 minutes more."
+    "You follow your auntie around the store. She picks up some ingredents."
+    a "What do you want for dinner?"
+    $ dinner = renpy.input("What do you want for dinner?")
+    a "Good choice. Hopefully the store has the ingredients for that."
+    "Astrid picks up the ingredients for [dinner]"
+    "You suddenly realise how lucky you are to be with a family member like astrid."
+    "So far, she is kind and caring. She gives you freedom, and isn't controlling."
+    "She is just really nice."
+    "She finsishes getting stuff, and hands all of the ingredients to Marty"
+    ma "Just that?"
+    a "Yes."
+    "You relise your still holding the notebooks and pens, and also hand them over."
+    ma "Good Choice."
+    "While marty counts up all the prices, someone else walks into the store."
+    if arlo_dinner == true:
+        m "It is Arlo, with his mum"
+        "This town must be really small."
+        m "Hey arlo"
+        ar "Hey!"
+        m "Do you know how many people live in this town?"
+        ar "Like..10 housholds?"
+        m "What?"
+        m "This town is tiny."
+        ar "What do you mean? What was it like where you used to live?"
+        m "I used to live in Melbourne, so like 5 million people."
+        ar "I have never been far outside of Katoomba."
+        ar "The most I have been is like 3 hours out of Katoomba."
+        m "Really?"
+        m "Why not?"
+        ar "my mum doesn't like cities. I don't know why."
+        m "Hmm."
+        m "Have you ever thought about what you want to do after school?"
+        ar "I mean..I'm going to have to work on the farm. I don't really have a choice."
+        m "Is that what you want to do?"
+        ar "not at all. "
+        m "oh."
+        m "are your parents strict?"
+        ar "Yes. I'm 17, but I get treated like i'm 13."
+        ar "so many rules."
+        m "thats so unfair"
+
+    else:
+
 
     return
