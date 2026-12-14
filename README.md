@@ -45,6 +45,6 @@ I didn't really use AI for this project! That shows that I am learning in my ski
 <img width="2818" height="1480" alt="image" src="https://github.com/user-attachments/assets/08639ad5-a2a8-49e5-91fd-5367278b70e5" />
 
 ## Notes
-Made with love. THE PIXEL ART BG's are SO polished i just wish their were more.
+Made with love. THE PIXEL ART BG's are SO polished i just wish their were more. Sadly I didn't have any time to draw some character art but I promise I intended on doing it.
 
 

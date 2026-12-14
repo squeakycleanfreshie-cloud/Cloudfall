@@ -425,6 +425,41 @@ label lunch:
     "You have 2 hours. You decide to have a nap."
     "..."
     a "Miles, wake up! We have to go. We are late!"
+    m "what?"
+    a "Jeez you are always asleep aren't you."
+    "You put on a nice shirt and rush over to astrid"
+    a "We are going to have to drive! We don't have time"
+    m "Why are we late?"
+    a "Because both of us decided to fall asleep! and I was supposed to be working on the farm."
+    "You hop in the car and drive over. It is 5:12. You are an hour and 12 minutes late!"
+    "You drive over. The drive is 6 minutes."
+    "You and astrid knock on the door of their house."
+    "Their house is slightly smaller than yours. But it looks a lot more new."
+    s "Hey Guys!"
+    a "Hi Sheryl!"
+    "Sheryl welcomes you into her house, and you all sit down in their living room,"
+    a "i'm so sorry we are late! We both fell asleep."
+    s "Oh it is fine."
+    s "Why don't you invite miles to your room, Arlo?"
+    ar "Sure."
+    if arlo_dinner == True:
+        ar "Hey miles."
+        m "Hi."
+        ar "See. My mum literally treats me like a kid."
+        menu:
+            "Thats so unfair":
+                $ arlo_relationship += 1
+                m "Thats so unfair!"
+                ar "Tell me about it."
+            "I mean, I didn't really notice it":
+                m "I mean, I didn't really notice it"
+                ar "What do you mean? She literally told me to 'go to my room'"
+                ar "I'm not 12, I'm 17."
+                m "I mean I guess."
+
+    else:
+    
+
 
 
 
