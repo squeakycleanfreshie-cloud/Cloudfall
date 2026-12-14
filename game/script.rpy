@@ -7,6 +7,7 @@ define a = Character("Astrid")
 define ar = Character("Arlo")
 define ma = Character("Marty")
 define c = Character("Cherryl")
+define t = Character("Tim")
 
 # image fit to screnn
 image menu = Transform("menu.png", xysize=(config.screen_width, config.screen_height), fit="fill")
@@ -436,10 +437,12 @@ label lunch:
     "You and astrid knock on the door of their house."
     "Their house is slightly smaller than yours. But it looks a lot more new."
     s "Hey Guys!"
+    t "Hello."
     a "Hi Sheryl!"
     "Sheryl welcomes you into her house, and you all sit down in their living room,"
     a "i'm so sorry we are late! We both fell asleep."
     s "Oh it is fine."
+    "Arlo's dad seems to be very quite and shy"
     s "Why don't you invite miles to your room, Arlo?"
     ar "Sure."
     if arlo_dinner == True:
@@ -456,10 +459,69 @@ label lunch:
                 ar "What do you mean? She literally told me to 'go to my room'"
                 ar "I'm not 12, I'm 17."
                 m "I mean I guess."
-
+        ar "Want to play a game?"
+        m "Depends."
+        ar "You can choose the game."
+        m "Bet."
+        menu:
+            "Truth or Dare":
+                jump truth_or_dare
+                ar "ohh, good choice."
+            "Poker":
+                ar "can we please play truth or dare. I don't really have anything to use as poker chips."
+                m "Fine"
+                jump truth_or_dare
+            "Cheat":
+                ar "What is this game?"
+                m "You know, like bullsh!t."
+                ar "I forgot to add a little rule."
+                ar "if i don't know it, we can't play it."
+                m "I can teach you."
+                ar "Can we just play truth or dare. "
+                    
+label truth_or_dare:
+    ar "Do you want to go first?"
+    m "Sure."
+    m "Truth or Dare?"
+    ar "Truth"
+    m "What is something you have never told anybody?"
+    # note do it
+    m "What?"
+    ar "Yeah."
+    m "Same!"
+    ar "No way."
+    m "Have you thought about telling your mum?"
+    ar "hell no!"
+    ar "she is as right wing as the rightest wings go."
+    m "What? I would never know?"
+    ar "Yeah. Just wait till she brings it up at dinner"
+    m "Oh"
+    m "Do you have a boyfreind?"
+    ar "No."
+    ar "You?"
+    m "I used to."
+    ar "Okay my turn."
+    ar "Truth or Dare?"
+    m "Truth"
+    ar "Rate me."
+    $ rate = renpy.input("Rate Arlo out of 10:", allow="0123456789", length=2).strip()
+    $ rate = min(int(rate), 10) if rate else 0
+    if rate >= 8:
+        $ arlo_relationship += 2
+        m "Easy. [rate]/10."
+        ar "Wow, okay. Thanks!"
+        "There is a sort of tension in the room"
+    elif rate >= 5:
+        $ arlo_relationship += 1
+        m "Solid [rate]/10."
+        ar "Fair enough."
+    elif rate >= 3:
+        m "Um... [rate]/10?"
+        ar "Ouch."
     else:
-    
-
+        m "[rate]/10."
+        ar "Wow. Okay then."
+        # finish this or else. 
 
 
 
