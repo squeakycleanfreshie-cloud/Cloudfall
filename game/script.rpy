@@ -323,7 +323,7 @@ label store_visit_drive:
     a "Okay. Just let me look for 5 minutes more."
     "You follow your auntie around the store. She picks up some ingredents."
     a "What do you want for dinner?"
-    $ dinner = renpy.input("What do you want for dinner?")
+    $ dinner = renpy.input("What do you want for dinner tommorow?")
     a "Good choice. Hopefully the store has the ingredients for that."
     "Astrid picks up the ingredients for [dinner]"
     "You suddenly realise how lucky you are to be with a family member like astrid."
@@ -372,7 +372,6 @@ label store_visit_drive:
         m "See you at dinner tonight!"
         ar "Bye!"
         "Arlo gets pulled away by his mum"
-        "You and Astrid also drive home. It is 1:30 by the time you get back."
         jump lunch
     else:
         a "Hey Sheryl!"
@@ -381,9 +380,14 @@ label store_visit_drive:
         m "Hello."
         ar "hi."
         a "We are going to have dinner tonight, and you will get to know Arlo."
+        m "Great."
+        "Sherryl and astrid have a little conversation, while arlo and you look at eachother aqardly."
+        "Sherryl and your auntie finish their conversation and they continue shopping."
+        jump lunch
         
 
 label lunch:
+    "You and Astrid drive home. It is 1:30 by the time you get back."
     a "Lunch time."
     a "What do you want in your sandwich?"
     $ s1 = renpy.input("First Ingredient:")
@@ -402,9 +406,26 @@ label lunch:
     "You then add the [s1]"
     "Top it with [s2]"
     "And add a little bit of [s3], but not too much"
-    
+    a "that looks delicous miles."
+    m "thanks!"
+    "you eat your masterpeice of a sandwich. It tastes pretty good."
+    "Astrid put pinapple and vegemite on her sandwhich."
+    m "that looks..."
+    menu:
+        "Discusting":
+            $ astrid_relationship += 1
+            m "That looks discusting!"
+            a "What do you mean? You have got the sweet pinapple with the salty vegemite. Its the perfect combo!"
 
-    else:
+        "Delicous":
+            m "That looks delicous."
+            a "Thanks. Most people would hate this combination."
+    "you wait for astrid to finish her lunch. She is a slower eater than you."
+    "She finishes, and tells you to chill for a while until 4:00 when you will walk over for dinner."
+    "You have 2 hours. You decide to have a nap."
+    "..."
+    a "Miles, wake up! We have to go. We are late!"
+
 
 
     return
